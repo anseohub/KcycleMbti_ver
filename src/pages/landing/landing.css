@@ -1,0 +1,70 @@
+body {
+  background-image: url("../../../public/assets/bg-landing.png");
+  background-size: cover;             
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #2a2a2a;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+}
+
+.landing-container {
+  text-align: center;
+  width: 100%;
+  padding: 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.title-box h1,
+.title-box p {
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.title-box h1 {
+  margin: 0 0 10px 0;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.title-box p {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.title-box {
+  margin-top: 18vh;
+}
+
+.start-btn {
+  display: inline-block;
+  margin-bottom: 15vh;
+  padding: 18px 50px;
+  font-size: 1.1rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 15px;
+  text-decoration: none;
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+@media (min-width: 768px) {
+  body {
+    background-size: contain;         
+    background-position: center top;
+  }
+}
